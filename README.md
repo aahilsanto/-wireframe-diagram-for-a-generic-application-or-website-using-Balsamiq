@@ -1,5 +1,8 @@
 # Wireframe Diagram for a Generic Application
 
+**Name:** Ahil Santo A
+
+**Reg no:** 212224040018
 
 ## Aim:
 To design a wireframe for a hotel website using Balsamiq, covering 5 essential screens — Splash, Login/Signup, Home/Dashboard, Room Listing, and Booking Checkout.
